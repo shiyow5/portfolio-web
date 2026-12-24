@@ -87,8 +87,7 @@ export function EditorialSite() {
               variants={fadeUp}
               className="md:col-span-7 text-lg md:text-xl text-on-surface-variant max-w-2xl"
             >
-              LLM アプリ・AI エージェント・ML をプロダクトとして実装します。
-              モデル選定から本番デプロイまで一人で通すのが得意です。
+              AIの研究開発とソフトウェアエンジニアリングを通じて、先端技術を実際の価値へと変換する。
             </motion.p>
             <motion.dl
               variants={fadeUp}

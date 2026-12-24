@@ -1,5 +1,14 @@
 [
   {
+    "id": "otsuka-intern",
+    "date": "2026-08-01",
+    "title": "大塚商会 サマーインターンシップ パーパス賞（TEKIJIN）",
+    "category": "award",
+    "summary": "3 人チームのリーダーとして、質問に答えられる社員を AI が紹介するシステム「TEKIJIN」を開発し、パーパス賞を受賞。",
+    "tags": ["internship", "award"],
+    "links": []
+  },
+  {
     "id": "matsuo-intern",
     "date": "2026-06-01",
     "title": "東京大学 松尾研究室 インターン開始",
@@ -13,7 +22,7 @@
     "date": "2026-04-01",
     "title": "会津大学大学院 コンピュータ理工学研究科 入学",
     "category": "education",
-    "summary": "コンピュータ理工学専攻へ。長文脈 LLM 推論の KV キャッシュ効率化を研究。",
+    "summary": "コンピュータ・情報システム学専攻 博士前期課程へ。長文脈 LLM 推論の KV キャッシュ効率化を研究。",
     "tags": ["llm", "research"],
     "links": []
   },
@@ -22,7 +31,7 @@
     "date": "2025-12-01",
     "title": "FASTBEAR を公開（アオタケ採択）",
     "category": "release",
-    "summary": "クマ出没情報を自動収集・構造化する AI エージェントを開発し公開。",
+    "summary": "クマ出没情報を自動収集・構造化するシステムをチームで開発し公開。担当は、LLM でニュースサイトからクマ出没情報を集めるクローラー。",
     "tags": ["ai-agent", "oss"],
     "links": [
       { "label": "Demo", "url": "https://fastbear.aisometry.com/" },
@@ -42,7 +51,7 @@
     "date": "2026-03-01",
     "title": "GDGoC Japan Hackathon 2026 優秀賞（Astralyx）",
     "category": "award",
-    "summary": "視聴履歴を 3D 可視化し AI が分析するアプリで優秀賞。AI パイプライン・3D 可視化を主担当。",
+    "summary": "視聴履歴を 3D の星空として可視化するアプリで優秀賞。視聴履歴から星空を作る処理、星の配置、クラスタリング（HDBSCAN を自作）を担当。",
     "tags": ["hackathon", "award"],
     "links": [
       {
