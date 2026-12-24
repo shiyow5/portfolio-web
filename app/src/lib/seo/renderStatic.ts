@@ -78,7 +78,7 @@ export const FAQ: FaqEntry[] = [
   },
   {
     q: 'shiyow の経歴は？',
-    a: '会津大学 コンピュータ理工学部を2026年3月に卒業し、同大学院 コンピュータ理工学研究科へ進学。2024年12月からOnplanetz株式会社でドキュメント構造化・RAGシステムの精度改善に、2026年6月から東京大学 松尾研究室で情報の構造化に関するリサーチに従事しています。',
+    a: '会津大学 コンピュータ理工学部を2026年3月に卒業し、同大学院 コンピュータ理工学研究科へ進学。2024年12月からOnplanetz株式会社でドキュメント構造化・RAGシステムの精度改善に、2026年6月から東京大学 松尾研究室で情報の構造化に関するリサーチに従事しています。2026年8月には大塚商会のサマーインターンシップで、質問に答えられる社員をAIが紹介するシステム「TEKIJIN」をチームリーダーとして開発し、パーパス賞を受賞しました。',
   },
   {
     q: 'このサイトのクローンAIとは何ですか？',
@@ -99,12 +99,12 @@ export function buildSite(profile: Profile): SeoSite {
     url: 'https://shiyow.dev/',
     location: profile.location,
     tagline:
-      'LLMアプリ・AIエージェント・機械学習をプロダクトとして実装するAIエンジニア。自作のクローンAIと話せるポートフォリオ。',
+      '研究室のAIを、人が使えるものにするAIエンジニア。LLMの研究と、生成AI・LLMアプリ・AIエージェントの開発に取り組む。自作のクローンAIと話せるポートフォリオ。',
     about:
-      'shiyow（しよを）は、生成AI・LLMアプリ・AIエージェント・RAG・機械学習をプロダクトとして実装するAIエンジニアです。' +
-      '会津大学大学院で長文脈LLM推論（KVキャッシュ効率化）を研究しながら、ハッカソン優秀賞のAstralyxや、クマ出没情報を' +
-      'AIが自動収集するFASTBEARなど、生成AIプロダクトを個人・チームで開発してきました。このポートフォリオサイトでは、' +
-      'モデル選定からコスト最適化・本番デプロイまで一人で通せる実装力の例として、自作のクローンAI（Gemini製）と対話できます。',
+      'shiyow（しよを）は、AIの研究とソフトウェア開発の両方に携わり、研究室のAIを人が使えるものにするAIエンジニアです。' +
+      '会津大学大学院で長文脈LLM推論（KVキャッシュ効率化）を研究しながら、生成AI・LLMアプリ・AIエージェント・RAG・機械学習の' +
+      'プロダクトを個人・チームで開発してきました。ハッカソン優秀賞のAstralyxや、クマ出没情報をAIが自動収集するFASTBEARでは、' +
+      '効果を測りながら期限内に使える形まで作り切りました。このポートフォリオサイトでは、自作のクローンAI（Gemini製）と対話できます。',
     // Ordered by the priority tiers in docs/SEO_KEYWORDS.md: named queries first
     // (they are winnable and cost the most when missed), then work names, then
     // the long-tail role/tech combinations. Single-word head terms are omitted
