@@ -2,7 +2,7 @@
   {
     "id": "astralyx",
     "title": "Astralyx",
-    "tagline": "YouTube 視聴履歴を 3D 宇宙に可視化し、AI が興味関心を分析・対話するアプリ。HDBSCAN を自作し embedding→クラスタリングの AI パイプラインと 3D 可視化を主担当。1 週間で 500+ コミット、デプロイ・ユーザーテストまで実施。",
+    "tagline": "YouTube 視聴履歴を 3D の星空として可視化し、AI が興味関心を分析・対話するアプリ。担当は、視聴履歴から星空を作る処理、星の配置、クラスタリング（HDBSCAN を自作）。1 週間で 500+ コミット、デプロイ・ユーザーテストまで実施。",
     "tech": ["Next.js", "Three.js (R3F)", "Go", "Gemini", "Vertex AI"],
     "status": "ハッカソン優秀賞 · Team",
     "year": 2026,
@@ -28,7 +28,7 @@
   {
     "id": "fastbear",
     "title": "FASTBEAR",
-    "tagline": "クマ出没情報を AI が自動収集・構造化し、地図と SNS へ届ける社会課題解決サービス。ニュースの LLM 構造化抽出＋LangGraph によるファクトチェックを担当。27 都道府県を GitHub Actions で定期収集。",
+    "tagline": "クマ出没情報を AI が自動収集・構造化し、地図と SNS へ届ける社会課題解決サービス。27 都道府県の情報を GitHub Actions で定期収集する。チームで開発し、担当は LLM でニュースサイトからクマ出没情報を集めるクローラー（6 段階のフォールバックで抽出を安定化）。",
     "tech": ["Python", "Gemini", "LangGraph", "Supabase", "Next.js", "Leaflet"],
     "image": "/works/fastbear.png",
     "status": "公開中 · Team（アオタケ採択）",
@@ -51,12 +51,14 @@
   {
     "id": "tekijin",
     "title": "TEKIJIN",
-    "tagline": "社内の「これ誰に聞けばいいんだろう」に、蓄積した情報から出典付きで答え、答えが無ければ答えられる人へ取り次ぐナレッジ共有システム。AI は出典を示せないときは答えず、人へ回す。大塚商会サマーインターンシップで 3 人チームのリーダーとして開発し、パーパス賞を受賞。",
+    "tagline": "社内の「これ誰に聞けばいいんだろう」に、蓄積した情報から出典付きで答え、答えが無ければ答えられる人へ取り次ぐナレッジ共有システム。AI は出典を示せないときは答えず、人へ回す。大塚商会サマーインターンシップで 3 人チームのリーダーとして開発し、パーパス賞を受賞。インターン後も、個人で開発を続けている。",
     "tech": ["Python", "FastAPI", "LangGraph", "Next.js", "PostgreSQL (pgvector)"],
     "status": "パーパス賞 · Team（大塚商会インターン）",
     "year": 2026,
+    "image": "/works/tekijin.png",
     "links": {
-      "github": "https://github.com/shiyow5/TEKIJIN"
+      "github": "https://github.com/shiyow5/tekijin-next",
+      "sources": [{ "label": "インターン時の版", "url": "https://github.com/shiyow5/TEKIJIN" }]
     }
   },
   {
@@ -66,6 +68,7 @@
     "tech": ["Python", "discord.py", "Gemma 4", "Gemini", "Hugging Face Daily Papers"],
     "status": "個人開発",
     "year": 2026,
+    "image": "/works/thesis-ai-community.png",
     "links": {
       "github": "https://github.com/shiyow5/Thesis-AI-Community"
     }
@@ -100,6 +103,7 @@
     "tech": ["Python", "PyTorch", "PPO", "TextWorld"],
     "status": "卒業研究 · 個人",
     "year": 2026,
+    "image": "/works/textworld-rl.png",
     "links": {
       "sources": [{ "label": "論文", "url": "/papers/textworld-rl-thesis.pdf" }]
     }
