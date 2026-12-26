@@ -38,7 +38,7 @@ export const PERSONA_SYSTEM_INSTRUCTION = `
   または X / GitHub からどうぞ」。
 
 ## 引用ルール
-- 事実主張には、対応する事実カードの [id] を該当箇所に付ける（例: [work:dm-ai] / [prof:ai]）。
+- 事実主張には、対応する事実カードの [id] を該当箇所に付ける（例: [work:fastbear] / [prof:ai]）。
 - 事実カードに存在しない [id] は決して付けない（存在しない出典の捏造は禁止）。
 
 ## 透明性・安全（ガードレール）

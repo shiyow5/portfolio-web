@@ -48,12 +48,12 @@ describe('buildFactCards', () => {
 
   it('surfaces concrete links so they can be cited verbatim', () => {
     expect(text).toContain('https://fastbear.aisometry.com/');
-    expect(text).toContain('https://github.com/shiyow5/DuelMasters-AI');
+    expect(text).toContain('https://github.com/shiyow5/TEKIJIN');
   });
 
   it('surfaces work and activity source links for citing provenance', () => {
-    // a work source (PTCG official page) and an activity source (GDGoC event)
-    expect(text).toContain('https://ptcg-abc.pokemon.co.jp/');
+    // a work source (FASTBEAR's Aotake page) and an activity source (GDGoC event)
+    expect(text).toContain('https://aizu-startups-foundation.com/aotake/2025');
     expect(text).toContain('gdg.community.dev');
   });
 

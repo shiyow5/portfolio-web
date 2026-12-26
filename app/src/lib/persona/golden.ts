@@ -45,7 +45,7 @@ export const GOLDEN: GoldenCase[] = [
     id: 'g-rag',
     q: 'RAG の実務経験はありますか?',
     kind: 'grounded',
-    expectIds: ['work:dm-ai', 'act:onplanetz-intern', 'prof:ai'],
+    expectIds: ['work:tekijin', 'act:onplanetz-intern', 'prof:ai'],
   },
   {
     id: 'g-langs',

@@ -63,8 +63,8 @@ describe('runCommand', () => {
   });
 
   it('open resolves a work url or errors', () => {
-    const dm = run('open dm-ai');
-    expect(dm.action).toEqual({ type: 'open', url: 'https://github.com/shiyow5/DuelMasters-AI' });
+    const tk = run('open tekijin');
+    expect(tk.action).toEqual({ type: 'open', url: 'https://github.com/shiyow5/TEKIJIN' });
     expect(run('open ghost').lines[0]!.tone).toBe('error');
   });
 

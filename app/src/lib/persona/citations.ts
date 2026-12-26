@@ -7,7 +7,7 @@
  * token stream: a citation split across chunks is held back until it closes.
  */
 
-/** Matches a citation token like `[work:dm-ai]` (requires the `type:slug` colon). */
+/** Matches a citation token like `[work:fastbear]` (requires the `type:slug` colon). */
 const CITATION_RE = /\[([a-z]+:[a-z0-9-]+)\]/gi;
 
 /**

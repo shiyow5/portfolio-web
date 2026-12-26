@@ -61,11 +61,20 @@
     ]
   },
   {
+    "id": "onplanetz-intern-end",
+    "date": "2026-06-30",
+    "title": "Onplanetz 株式会社 インターン終了",
+    "category": "job",
+    "summary": "2024 年 12 月から続けたドキュメント構造化・RAG システムの精度改善のインターンを終了。",
+    "tags": ["internship", "rag"],
+    "links": []
+  },
+  {
     "id": "onplanetz-intern",
     "date": "2024-12-01",
     "title": "Onplanetz 株式会社 インターン開始",
     "category": "job",
-    "summary": "ドキュメント構造化・RAG システムの精度改善に従事（〜2026.6）。",
+    "summary": "ドキュメント構造化・RAG システムの精度改善に従事。",
     "tags": ["internship", "rag"],
     "links": []
   },

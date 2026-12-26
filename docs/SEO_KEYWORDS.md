@@ -43,10 +43,10 @@ shiyow.dev が「誰の・何のサイトか」で見つかるための検索語
 | ------------------------------------------------------------------------ | ----------------------------------------------------------- |
 | `Astralyx` / `Astralyx ハッカソン` / `GDGoC Japan Hackathon 2026 優秀賞` | Works + `CreativeWork` + FAQ                                |
 | `FASTBEAR` / `クマ出没 AI` / `クマ出没情報 自動収集`                     | Works + `CreativeWork` + 外部リンク（デモ・プレスリリース） |
-| `DM-AI` / `デュエルマスターズ AI` / `デュエマ ルール検索 AI`             | Works + `CreativeWork`                                      |
+| `TEKIJIN` / `大塚商会 インターン パーパス賞`                             | Works + `CreativeWork` + Activity                           |
 | `お絵描きバトラー`                                                       | Works + `CreativeWork`                                      |
 | `Pokémon Cry Stats Predictor` / `ポケモン 鳴き声 種族値 予測`            | Works + `CreativeWork`                                      |
-| `PTCG-AI` / `ポケモンカード AI Kaggle`                                   | Works + `CreativeWork`                                      |
+| `Thesis-AI-Community` / `論文 AI 議論 Discord`                           | Works + `CreativeWork`                                      |
 | `TextWorld 強化学習 卒業研究`                                            | Works + Activity + 論文 PDF                                 |
 
 作品名は**外部リンク（GitHub / デモ / プレスリリース / Kaggle）が被リンク源**になる。作品を公開したら、その先から shiyow.dev へ相互リンクを張るのが最も効く。
@@ -60,7 +60,7 @@ shiyow.dev が「誰の・何のサイトか」で見つかるための検索語
 | `AIエンジニア ポートフォリオ`                           | `<title>` / description / keywords |
 | `クローンAI ポートフォリオ` / `自分のクローンAI サイト` | FAQ / Works「shiyow.dev」/ tagline |
 | `LLMアプリ 個人開発 事例`                               | Works 全般 / Tech Stack            |
-| `RAG 実装 事例 個人開発`                                | Works「DM-AI」/ `knowsAbout`       |
+| `RAG 実装 事例 個人開発`                                | Works「TEKIJIN」/ `knowsAbout`     |
 | `LangGraph 個人開発`                                    | Works「FASTBEAR」/ Tech Stack      |
 | `KVキャッシュ 効率化 研究`                              | Works「長文脈 LLM 推論の効率化」   |
 | `Gemini SSE ストリーミング Cloudflare`                  | Works「shiyow.dev」                |
