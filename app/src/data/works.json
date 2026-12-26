@@ -49,13 +49,26 @@
     }
   },
   {
-    "id": "dm-ai",
-    "title": "DM-AI",
-    "tagline": "デュエル・マスターズ Q&A ボット。RAG＋構造化 DB＋Function Calling のハイブリッドで、ルール検索（条文番号付き）・デッキ評価・環境分析を統合。",
-    "tech": ["Next.js", "Hono", "Gemini", "Supabase (pgvector)", "Drizzle"],
-    "status": "公開 · 個人",
+    "id": "tekijin",
+    "title": "TEKIJIN",
+    "tagline": "社内の「これ誰に聞けばいいんだろう」に、蓄積した情報から出典付きで答え、答えが無ければ答えられる人へ取り次ぐナレッジ共有システム。AI は出典を示せないときは答えず、人へ回す。大塚商会サマーインターンシップで 3 人チームのリーダーとして開発し、パーパス賞を受賞。",
+    "tech": ["Python", "FastAPI", "LangGraph", "Next.js", "PostgreSQL (pgvector)"],
+    "status": "パーパス賞 · Team（大塚商会インターン）",
     "year": 2026,
-    "links": { "github": "https://github.com/shiyow5/DuelMasters-AI" }
+    "links": {
+      "github": "https://github.com/shiyow5/TEKIJIN"
+    }
+  },
+  {
+    "id": "thesis-ai-community",
+    "title": "Thesis-AI-Community",
+    "tagline": "論文の理解を助ける Discord の AI 議論コミュニティ。教授・ドメイン専門家・他分野の研究生・素人の 4 役の AI が、論文について日本語で議論する。話題の論文を毎日自動で取り上げ、URL を送ればその論文で議論を始め、途中の質問には最適な役が答える。",
+    "tech": ["Python", "discord.py", "Gemma 4", "Gemini", "Hugging Face Daily Papers"],
+    "status": "個人開発",
+    "year": 2026,
+    "links": {
+      "github": "https://github.com/shiyow5/Thesis-AI-Community"
+    }
   },
   {
     "id": "pokemon-cry",
@@ -65,28 +78,6 @@
     "status": "公開 · 個人",
     "year": 2025,
     "links": { "github": "https://github.com/shiyow5/pokemon-cry-stats-predictor" }
-  },
-  {
-    "id": "ptcg-ai",
-    "title": "PTCG-AI Battle Challenge",
-    "tagline": "ポケモンカード AI エージェント（Kaggle「Pokemon TCG AI Battle」）。戦略決定ロジックの実装・学習・評価を担当。提出パイプラインや対戦テストの整備はチームメンバーが担当。現在進行中のプロジェクト。",
-    "tech": ["Python", "Kaggle"],
-    "status": "コンペ進行中 · Team",
-    "year": 2026,
-    "links": {
-      "demo": "https://www.kaggle.com/sshow14",
-      "sources": [
-        { "label": "公式", "url": "https://ptcg-abc.pokemon.co.jp/" },
-        {
-          "label": "Kaggle: ABC",
-          "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle/overview"
-        },
-        {
-          "label": "Kaggle: Strategy",
-          "url": "https://www.kaggle.com/competitions/pokemon-tcg-ai-battle-challenge-strategy/overview"
-        }
-      ]
-    }
   },
   {
     "id": "oekaki-battler",

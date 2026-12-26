@@ -1,12 +1,12 @@
 import { describe, expect, it } from 'vitest';
 import { makeCitationGuard, stripUnknownCitations } from './citations';
 
-const IDS = new Set(['work:dm-ai', 'prof:ai', 'act:matsuo-intern']);
+const IDS = new Set(['work:fastbear', 'prof:ai', 'act:matsuo-intern']);
 
 describe('stripUnknownCitations', () => {
   it('keeps citations that resolve to a known id', () => {
-    expect(stripUnknownCitations('実装しました [work:dm-ai]', IDS)).toBe(
-      '実装しました [work:dm-ai]',
+    expect(stripUnknownCitations('実装しました [work:fastbear]', IDS)).toBe(
+      '実装しました [work:fastbear]',
     );
   });
 
@@ -49,7 +49,7 @@ describe('makeCitationGuard (streaming)', () => {
   }
 
   const SAMPLES = [
-    '松尾研で研究中です [act:matsuo-intern] 。RAG は [work:dm-ai] が例です。',
+    '松尾研で研究中です [act:matsuo-intern] 。RAG は [work:fastbear] が例です。',
     'これは捏造です [work:fake-award] が、本物は [prof:ai] です。',
     '括弧 [1] と [未確認] はそのまま。',
   ];
@@ -65,9 +65,9 @@ describe('makeCitationGuard (streaming)', () => {
 
   it('holds back a half-arrived citation until it closes', () => {
     const guard = makeCitationGuard(IDS);
-    const a = guard.push('答えは [work:dm-');
+    const a = guard.push('答えは [work:fast');
     expect(a).toBe('答えは '); // the open citation is withheld, not emitted raw
-    const b = guard.push('ai] です');
-    expect(a + b).toBe('答えは [work:dm-ai] です');
+    const b = guard.push('bear] です');
+    expect(a + b).toBe('答えは [work:fastbear] です');
   });
 });
